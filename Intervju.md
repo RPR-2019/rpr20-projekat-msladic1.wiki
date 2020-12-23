@@ -18,7 +18,7 @@ Sada možemo preći na neka konkretnija pitanja.
 10.	U slučaju da je odgovor na prethodno pitanje DA, da li treba omogućiti da se student upiše na kurs, ako profesor to od njega zahtjeva?
 11.	Koji sve formati dokumenata trebaju biti podržani (.txt, .pdf, .docx, .ppt, .zip, .rar...)?
 12.	Da li registrovani korisnici trebaju imati mogućnost  da postave sliku, tj. avatar za svoj account?
-13.	Da li korisnik treba imati mogućnost da otvori pregled na svoj account i po potrebi izmjeni neke informacije?
+13.	Da li korisnik treba imati mogućnost da otvori pregled na svoj account i po potrebi izmjeni neke informacije? Također da li je potrebno omogućiti promjenu lozinke (u slučaju da se ista zaboravi ili neki drugi razlog)?
 14.	U slučaju da je prethodni odgovor DA, da li student prilikom otvaranja pregleda svog accounta treba da ima mogućnost da vidi pretmete na koje je 
         upisan i ako da da li treba omogućiti da pristupi tom predmetu sa te stranice putem nekog linka? Da li profesor koji gleda svoj profil treba da 
         ima mogućnost da vidi studente i broj studenata na predmetu koji predaje i pristupi profilu određenog studenta putem linka?
