@@ -1,5 +1,9 @@
 Pitanja za razvoj Aplikacije za upravljanje nastavnim materijalima
 
+Na samom početku ako možete da ukratko objasnite koja je osnovna namjena Vaše aplikacije i šta otprilike očekujete da budete u mogućnosti raditi sa finalnim proizvodom? 
+
+Sada možemo preći na neka konkretnija pitanja.
+
 1.	Ko su planirani korisnici vaše aplikacije (pretpostavka studenti i profesori)?
 2.	Da li studentima i profesorima treba omogućiti različita prava pristupa aplikaciji (tj. da studenti mogu samo pregledati i downloadovati nastavne 
         materijale, a profesori ih i objavljivati)?
