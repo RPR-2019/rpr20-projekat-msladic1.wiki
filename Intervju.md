@@ -43,4 +43,4 @@ Sada možemo preći na neka konkretnija pitanja.
 30.	U slučaju da su u prethodnim pitanjima izostavljene neke bitne funkcionalnosti koje želite da budu implementirane, molim Vas da ih navedete i 
         opišete.
 
-
+Nadam se uspješnoj saradnji i da ćete biti zadovoljni finalnim proizvodom.
