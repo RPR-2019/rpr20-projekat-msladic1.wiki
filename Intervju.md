@@ -44,3 +44,36 @@ Sada možemo preći na neka konkretnija pitanja.
         opišete.
 
 Nadam se uspješnoj saradnji i da ćete biti zadovoljni finalnim proizvodom.
+
+
+**Odgovori**:
+
+1. Da, korisnici aplikacije su studenti i profesori.
+2. Da, studenti samo imaju pravo pregleda materijala koji su im dostupni. Profesori su ti koji mogu kreirati nove materijale, uređivati ili brisati stare, upisivati studente na predmet i sl.
+3. Da, administrator ima sve privilegije nad sistemom, kao i kreiranje/brisanje predmeta i sl.
+4. Prilikom registracije studenta, potrebno je unijeti osnovne informacije poput imena, prezimena, JMBG, roditelja, datum rođenja, prethodno školovanje, broj index-a i sl. Prilikom registracije nastavnika, potrebno je također unijeti ime, prezime, JMBG, datum rođenja, titulu i sl. Osim ovih osnovnih informacija, potrebno je unijeti korisničko ime, email i lozinku koju korisnik želi da koristi. Potrebno je ponuditi i generisano korisničko ime u formatu: <prvo slovo imena><prezime><redni broj ukoliko postoje korisnici s jednakim prethodnim poljima>
+5. Da, nakon registracije se korisnik prijavljuje pomoću korisničkog imena i lozinke.
+6. Ne, login informacije studenta i profesora se ne razlikuju. Oba imaju korisničko ime i lozinku kojom se prijavljuju.
+7. Ne, osoba mora biti prijavljena da bi ikako pristupila aplikaciji.
+8. Pošto je login obavezan, to je prvo što se prikaže kada se aplikacija pokrene.
+9. Pošto je login obavezan i profesor ili administrator vrše upis studenata, nema potrebe za zaključavanjem predmeta.
+10. Prethodno odgovoreno. Profesor ili administrator su ti koji upisuju studente na kurseve, tako da ne treba podržati samostalan upis.
+11. Svi koje ste naveli su dovoljni.
+12. Da, potrebno je da mogu odabrati sliku ili sa svog računara ili neku sa interneta pomoću linka.
+13. Moguće je promijeniti samo određene lične informacije koje nisu kritične, tipa korisničkog imena koje je jedinstveno i nepromjenjivo. Promjenu lozinke je moguće vršiti samo ukoliko je korisnik već prijavljen, ali ne postoji mogućnost za reset lozinke.
+14. Da, potrebno je da korisnik nakon prijave ima prikazan nešto slično dashboard-u, na kojem može vidjeti neke informacije o sebi i informacije o predmetima. U slučaju profesora su to predmeti za koje je zadužen, a u slučaju studenta su to predmeti na koje je upisan. Trebalo bi omogućiti da klikom na neku od tih stavki, korisnik može otići na pregled tog predmeta.
+15. Oglasna ploča bi bila korisna, pa bi se na dashboardu studenta mogle ispisati posljednje objave, a na posebnoj stranici da mogu pregledati i starije objave. Profesori ili administrator bi mogli kreirati te kratke obavijesti.
+16. Da, potrebno je prikazati grešku ukoliko polje nije validnog formata, a greška se može prikazati tek na promjenu polja, ali nije greška ni prilikom pisanja izbaciti grešku.
+17. Da.
+18. Da.
+19. Da.
+20. Da, svaka objava profesora može da ima kratki opis i opcionalno neku datoteku prikačenu uz tu objavu.
+22. Da.
+23. Već smo ranije rekli da korisnik mora biti prijavljen, a rekli smo i da se dashboard studenta i profesora razlikuju.
+24. Bilo bi zgodno, ali nije nužno.
+25. Ne baš. Dizajn se ostavlja vama na procjenu šta bi bilo najugodnije korisnicima.
+26. Nije nužno, ali ukoliko smatrate da možete i da će doprinijeti korisničkom iskustu, možete. Samo nemojte da oduzme fokus od bitnijih stvari.
+27. Nije nužno.
+28. Potrebno je da aplikacija ima meni sa nekim čestim funkcionalnostima i neka bude jednak meni kroz čitavu aplikaciju.
+29. Ustanovili smo da je nakon prijave dashboard ono što korisnik vidi prvo, tako da je to početna strana korisnika, ali bi bilo korisno da može preći sa stranice predmeta na svoj dashboard.
+30. Poprilično ste detaljno postavili pitanja, a nadam se da su odgovori dovoljni da imate bolju ideju o aplikaciji.
